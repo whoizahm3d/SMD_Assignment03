@@ -4,7 +4,7 @@ TaskFlow is a robust project management Android application designed to help tea
 
 ## Author & Course
 - **Author:** Ali Ahmad (23L-2619)
-- **Course:** Software for Mobile Devices (Assignment 3)
+- **Course:** Software for Mobile Devices (Assignment 3 and 4)
 
 ---
 
